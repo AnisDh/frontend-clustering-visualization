@@ -1,3 +1,5 @@
+> The code from this repository has been integrated to the [frontend-platform monorepo](https://github.com/cyberrangecz/frontend-platform), where development and maintenance continue.
+
 # CyberRangeᶜᶻ Platform Trainings Clustering Visualization
 
 The visualization provides three views with distinct processing of collected data - a subset of features that define the
